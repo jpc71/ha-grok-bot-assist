@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Grok Bot Assist",
+        "description": "Enter the webhook details from your Grok Bot routine.",
+        "data": {
+          "name": "Name",
+          "webhook_url": "Webhook URL",
+          "auth_header": "Authorization header (Bearer ...)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Acknowledgment",
+        "description": "The bot speaks the real answer later on the satellite. This is only the immediate response, so the voice pipeline can finish. Spoken text is editable. Tone plays the Assist chime on a Voice satellite and is silent in the typed Assist dialog. Silent plays nothing. Changes apply to the next request.",
+        "data": {
+          "ack_mode": "Acknowledgment",
+          "ack_text": "Spoken acknowledgment"
+        },
+        "data_description": {
+          "ack_mode": "What the satellite does right after you speak, before the bot replies.",
+          "ack_text": "Spoken when acknowledgment is set to short speech. Ignored for tone and silent."
+        }
+      }
+    },
+    "error": {
+      "ack_text_required": "Enter the words to speak."
+    }
+  },
+  "selector": {
+    "ack_mode": {
+      "options": {
+        "spoken": "Short spoken acknowledgment",
+        "tone": "Tone only",
+        "silent": "Silent"
+      }
+    }
+  }
+}
