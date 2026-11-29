@@ -1,0 +1,15 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Grok Bot Assist",
+        "description": "Enter the webhook details from your Grok Bot routine.",
+        "data": {
+          "name": "Name",
+          "webhook_url": "Webhook URL",
+          "auth_header": "Authorization header (Bearer ...)"
+        }
+      }
+    }
+  }
+}

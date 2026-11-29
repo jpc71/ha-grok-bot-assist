@@ -1,0 +1,12 @@
+{
+  "domain": "grok_bot_assist",
+  "name": "Grok Bot Assist",
+  "codeowners": ["@jpc71"],
+  "config_flow": true,
+  "dependencies": ["conversation"],
+  "documentation": "https://github.com/jpc71/ha-grok-bot-assist",
+  "issue_tracker": "https://github.com/jpc71/ha-grok-bot-assist/issues",
+  "iot_class": "cloud_push",
+  "requirements": [],
+  "version": "0.1.0"
+}

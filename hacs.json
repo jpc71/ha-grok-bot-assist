@@ -1,0 +1,8 @@
+{
+  "name": "Grok Bot Assist",
+  "content_in_root": false,
+  "filename": "custom_components/grok_bot_assist",
+  "country": ["US"],
+  "homeassistant": "2024.12.0",
+  "zip_release": true
+}
